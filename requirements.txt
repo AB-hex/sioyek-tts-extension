@@ -1,0 +1,5 @@
+gTTS
+pygame
+pymupdf
+nltk
+sioyek
